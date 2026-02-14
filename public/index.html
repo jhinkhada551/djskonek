@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>DJs Konek</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="login">
+<h2>Enter DJs Konek</h2>
+<input id="djName" placeholder="DJ Name">
+<input id="clubName" placeholder="Club / Group Name">
+<select id="icon">
+<option value="🎧">🎧</option>
+<option value="🔥">🔥</option>
+<option value="🎶">🎶</option>
+<option value="🎤">🎤</option>
+<option value="💿">💿</option>
+</select>
+<button onclick="enterChat()">Enter Chat</button>
+</div>
+
+<div id="chat" style="display:none;">
+<h2>DJs Konek - Public Chat</h2>
+<div id="messages"></div>
+<div id="typing"></div>
+<input type="file" id="fileInput">
+<input id="msgInput" placeholder="Type message...">
+<button onclick="sendMessage()">Send</button>
+</div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

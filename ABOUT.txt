@@ -1,0 +1,14 @@
+
+DJs Konek
+
+A public real-time chat platform for DJs and Music Producers.
+No login required.
+
+Features:
+- Public chat
+- Share images, videos, links, audio files
+- Typing indicator
+- Messages auto-delete after 3 days
+- Selectable DJ icon
+
+Developed by DJ JHIN
